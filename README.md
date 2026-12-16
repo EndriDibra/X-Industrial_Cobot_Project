@@ -1,8 +1,8 @@
-<img width="545" height="376" alt="HMI_Start" src="https://github.com/user-attachments/assets/47523150-726a-428a-a8d2-8a0f073e171b" /># X-Industrial_Cobot_Project
+# X-Industrial_Cobot_Project
 This is a project tailored to my internship conducted with Aalborg university and Fraunhofer IIS, in Dresden, for autumn semester and academic year 2026-2027.
 It investigates the development and evaluation of an AI pipeline combining computer vision and reinforcement learning, built to enable a UR3 collaborative robot to detect, grasp, and insert an industrial plug into its matching socket, both placed previously at arbitrary positions and orientations.
 
-<h2 align="center">Prensilia MIA Hand</h2>
+<h2 align="center">UR3e Full Demonstration</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=lD4TMpEleD8" target="_blank">
@@ -18,21 +18,27 @@ So, this implementation starts with the UR3e cobot utilizing its computer vision
 Then, for the purpose of ensuring that the detector is aware of where do the starting and ending point of the object begin and end, to eliminate the orientation ambiguity, the vision pipeline makes use of a ResNet18 CNN classifier, where it is trained with images that have the top and bottom view of the object. When the detector sees the object at its top view, then two keypoints (Rear, Front) are placed accordingly, creating an arrow that points and displays the angle that the object currently is at, starting from the the Rear point to the Front point. So, when the view is top, the Rear is placed in the right side of the object, and the Front in the left side of it. If it sees it at its bottom view, the two keypoints are reversed, thus the Rear is in the left side, and the Front in the right side. Finally, the top and bottom options of the object are decided from the user.
 
 <h2 align="center">Plug Detection</h2>
+
 https://github.com/user-attachments/assets/3d6a293c-8642-4628-a75b-da0474d5cde6
 
 <h2 align="center">Multi Plugs Detection</h2>
+
 https://github.com/user-attachments/assets/dfdc2f94-986e-41c6-be43-3dd95b32a150
 
 <h2 align="center">Socket Detection</h2>
+
 https://github.com/user-attachments/assets/3189735c-85e5-479d-81aa-e8236d2689f3
 
 <h2 align="center">Metal Plug Detection</h2>
+
 https://github.com/user-attachments/assets/7592c309-d053-42e4-bfd8-661ae1e09728
 
 <h2 align="center">Black Plug Detection</h2>
+
 https://github.com/user-attachments/assets/210f970f-cf49-48e8-8127-c8c0341f7c0e
 
 <h2 align="center">Black Socket Detection</h2>
+
 https://github.com/user-attachments/assets/adbcae6c-49ce-4ba1-a8be-f61cf944f70e
 
 ### Object Grasping with MoveIt
@@ -41,7 +47,7 @@ After that, the vision pipeline saves the pose of the socket and plug, and by ma
 ### Reinforcement Learning for Object Manipulation
 The next step, is to insert the plug into the socket, which is achieved by training in new poses and applying a pre-trained RL policy that has learned how to insert a plug, by using camera images and force/torque feedback to perform the contact-rich insertion, a trial and error method.
 
-<h2 align="center">Prensilia MIA Hand</h2>
+<h2 align="center">Plug Insertion</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=qSq0PUcE7L0" target="_blank">
