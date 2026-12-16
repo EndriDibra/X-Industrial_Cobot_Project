@@ -15,8 +15,12 @@ It investigates the development and evaluation of an AI pipeline combining compu
 ### Quick Info
 Because the work is conducted for Fraunhofer IIS, i have uploaded in this repository only the code and files that were not done at their facilities, to not violate any copyright rights and permissions.
 
+---
+
 ### AI Vision Classification, Detection, Segmentation
 So, this implementation starts with the UR3e cobot utilizing its computer vision tasks, by using a Mask R-CNN model, the Detectron2 from META! The main purpose of the vision detector, is to classify and detect an object, and then segment its region-of-interest (ROI), which is a colored mask applied on the object, in order to distinguish it from the other objects around it.
+
+---
 
 ### Object Orientation Detection
 Then, for the purpose of ensuring that the detector is aware of where do the starting and ending point of the object begin and end, to eliminate the orientation ambiguity, the vision pipeline makes use of a ResNet18 CNN classifier, where it is trained with images that have the top and bottom view of the object.
@@ -47,8 +51,12 @@ https://github.com/user-attachments/assets/210f970f-cf49-48e8-8127-c8c0341f7c0e
 
 https://github.com/user-attachments/assets/adbcae6c-49ce-4ba1-a8be-f61cf944f70e
 
+---
+
 ### Object Grasping with MoveIt
 After that, the vision pipeline saves the pose of the socket and plug, and by making use of the MoveIt framework, to calculate the inverse kinematics for the plug, so that the UR3e cobot can grasp it, pick it, place it above the socket, and align it with the socket accordingly.
+
+---
 
 ### Reinforcement Learning for Object Insertion
 The next step, is to insert the plug into the socket, which is achieved by training in new poses and applying a pre-trained RL policy that has learned how to insert a plug, by using camera images and force/torque feedback to perform the contact-rich insertion, a trial and error method.
@@ -61,6 +69,8 @@ The next step, is to insert the plug into the socket, which is achieved by train
   </a>
 </p>
 
+---
+
 ### Different CNN Architectures and their Quantized Versions Benchmarking
 Furthermore, in this project in order to obtain a clearer view on the capabilities of CNN architectures, the ones that the entire vision pipeline is based on, i have benchmarked:
 - 3 custom CNNs
@@ -68,6 +78,8 @@ Furthermore, in this project in order to obtain a clearer view on the capabiliti
 - and their FP32, FP16, and INT8 quantized versions
 
 to check if by getting to lighter versions of the models, we loose a big part of their accuracy and precision.
+
+---
 
 ### Explainable Artificial Intelligence (XAI) on CNNs, TFs, ResNet18 and Detectron2 Models
 Continuing, i have explored some Explainable Artificial Intelligence (XAI) methods such as Grad-CAM, to provide some transparency and honestly a clearer view on how do the AI CNN models operate, or on what features of the object they focus when classifying them! Deciphering the ambiguity of their the black-box nature. 
@@ -81,6 +93,8 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
   <img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" />
   <img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" />
 </p>
+
+---
 
 ### Custom Made HMI for Training AI Vision Detectors
 Finally, to train and test the AI vision models like Detectron2 in this project, i have designed and developed a custom made HMI software tool. It offers options such as:
@@ -107,11 +121,17 @@ Eventually, the user has the option to project the 6D pose of the detected objec
   </a>
 </p>
 
+---
+
 ### Conclusion
 As shown on the videos and images above, the UR3e cobot and the AI vision pipeline can successfully operate and execute their tasks. The proposed 5 objects are detected properly. The plug is indeed inserted into the socket by the UR3e cobot using its vision pipeline. However, it should be mentioned that rectangular shaped objects like the black socket, can cause a confusion regarding the part of the keypoints (Rear, Front) placement, since the placement is based on the short and long sides of the bounding box of an object. A rectangular shaped object, has its sides equally in length. That can be addressed as a limitation of the vision system, and a future task to be solved.
 
+---
+
 ### CNN, Transfer Learning Benchmarking and XAI
 The code for the CNN benchmarking and the Score-CAM / Grad-CAM explainability study above is in this repository, together with the dataset, the trained models and the results.
+
+---
 
 #### Repository Structure
 ```
@@ -138,6 +158,8 @@ X-Industrial_Cobot_Project/
 ```
 The files ending in `_old` (in TFs/) are the MobileNetV2 Score-CAM results before the log-odds weights were added, kept to show the score saturation problem.
 
+---
+
 #### Dataset Structure
 The dataset is already split into train and val, with one folder per class. Every image is a 224x224 RGB PNG.
 ```
@@ -157,11 +179,15 @@ Dataset/
 ```
 In total 906 train and 101 val images. The class names are read from the folder names in alphabetical order, so a new class can be added just by adding a new folder in both train/ and val/.
 
+---
+
 #### Installation
 The code was run with Python 3.11 and TensorFlow 2.15 (Keras 2).
 ```bash
 pip install tensorflow==2.15.0 opencv-python numpy==1.26.4 pandas matplotlib seaborn scikit-learn scikit-image scipy psutil pillow
 ```
+
+---
 
 #### How to Run the Code
 Every script finds the dataset and the models relative to its own location, so it can be run from any folder.
@@ -195,10 +221,14 @@ python CNNs/crad_cam.py
 python TFs/crad_cam.py
 ```
 
+---
+
 ### Author
 - Endri Dibra
 - Aalborg University, Aalborg, Denmark
 - Fraunhofer IIS, Dresden, Germany
+
+---
 
 ### Supervisors
 - Dimitris Chrysostomou, AAU
