@@ -46,7 +46,7 @@ After that, the vision pipeline saves the pose of the socket and plug, and by ma
 ### Reinforcement Learning for Object Insertion
 The next step, is to insert the plug into the socket, which is achieved by training in new poses and applying a pre-trained RL policy that has learned how to insert a plug, by using camera images and force/torque feedback to perform the contact-rich insertion, a trial and error method.
 
-<h2 align="center">Plug Insertion</h2>
+<h2 align="center">Plug Insertion Video</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=qSq0PUcE7L0" target="_blank">
@@ -73,7 +73,7 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
 ### Custom Made HMI for Training AI Vision Detectors
 Finally, to train and test the AI vision models like Detectron2 in this project, i have designed and developed a custom made HMI software tool. It offers options such as creating a dataset folder, capturing images live via a camera or loading them from a folder, annotating the objects of interest on the images manually by using SAM2 Vision from META or automatically by using SIFT + RANSAC feature detector or YOLOE Vision from Ultralytics. Then the user can split the dataset into train and validation subfolders inside the main dataset folder, perform augmentation and finally train, test and run live on camera the fine-tuned detector. Eventually, the user has the option to project the 6D pose of the detected objects to RViz 3D visualizer, to see them in simulation too.
 
-<h2 align="center">HMI Tool</h2>
+<h2 align="center">HMI Tool Video</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=I2uCC1cRZ7M" target="_blank">
