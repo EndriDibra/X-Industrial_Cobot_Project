@@ -61,6 +61,7 @@ Furthermore, in this project in order to obtain a clearer view on the capabiliti
 - 3 custom CNNs
 - 2 Transfer Learning models
 - and their FP32, FP16, and INT8 quantized versions
+
 to check if by getting to lighter versions of the models, we loose a big part of their accuracy and precision.
 
 ### Explainable Artificial Intelligence (XAI) on CNNs, TFs, ResNet18 and Detectron2 Models
