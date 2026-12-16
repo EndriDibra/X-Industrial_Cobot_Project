@@ -9,7 +9,9 @@ It investigates the development and evaluation of an AI pipeline combining compu
     <img width="1275" height="717" alt="Endri_UR3e" src="https://github.com/user-attachments/assets/df94ec1d-a0c7-4406-83f9-6ee0a2779bcc" />
   </a>
 </p>
- 
+
+---
+
 ### Quick Info
 Because the work is conducted for Fraunhofer IIS, i have uploaded in this repository only the code and files that were not done at their facilities, to not violate any copyright rights and permissions.
 
