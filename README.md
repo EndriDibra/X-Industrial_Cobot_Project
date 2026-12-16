@@ -79,17 +79,19 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
 
 ### Custom Made HMI for Training AI Vision Detectors
 Finally, to train and test the AI vision models like Detectron2 in this project, i have designed and developed a custom made HMI software tool. It offers options such as:
-- creating a dataset folder
-- capturing images live via a camera or loading them from a folder
-- annotating the objects of interest on the images
-- manually by using SAM2 Vision from META
-- automatically by using SIFT + RANSAC feature detector
+- Creating a dataset folder
+- Capturing images live via a camera or loading them from a folder
+- Annotating the objects of interest on the images
+- Manually by using SAM2 Vision from META
+- Automatically by using SIFT + RANSAC feature detector
 - or YOLOE Vision from Ultralytics
+
 Then the user can:
-- split the dataset into train and validation subfolders inside the main dataset folder
-- perform augmentation
-- and finally train, test
-- and run live on camera the fine-tuned detector
+- Split the dataset into train and validation subfolders inside the main dataset folder
+- Perform augmentation methods on the images
+- and finally Train, Test
+- and Run live on camera the fine-tuned detector
+
 Eventually, the user has the option to project the 6D pose of the detected objects to RViz 3D visualizer, to see them in simulation too.
 
 <h2 align="center">HMI Tool Video</h2>
