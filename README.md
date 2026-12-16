@@ -156,7 +156,6 @@ X-Industrial_Cobot_Project/
     ├── mobilenet_comparison_results.csv, mobilenet_metrics_comparison.png
     └── crad_cam_results.csv, crad_cam_summary.csv, crad_cam_images/
 ```
-The files ending in `_old` (in TFs/) are the MobileNetV2 Score-CAM results before the log-odds weights were added, kept to show the score saturation problem.
 
 ---
 
@@ -234,5 +233,9 @@ python TFs/crad_cam.py
 - Dimitris Chrysostomou, AAU
 - Martin Dehmel, Fraunhofer IIS
 
+---
+
 ### Academic Year
 - 2026 - 2027
+
+---
