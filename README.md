@@ -1,4 +1,4 @@
-# X-Industrial_Cobot_Project
+# X-Industrial_Cobot_Project 
 This is a project tailored to my internship conducted with Aalborg university and Fraunhofer IIS, in Dresden, for autumn semester and academic year 2026-2027.
 It investigates the development and evaluation of an AI pipeline combining computer vision and reinforcement learning, built to enable a UR3 collaborative robot to detect, grasp, and insert an industrial plug into its matching socket, both placed previously at arbitrary positions and orientations.
 
@@ -20,30 +20,30 @@ Then, for the purpose of ensuring that the detector is aware of where do the sta
 
 https://github.com/user-attachments/assets/3d6a293c-8642-4628-a75b-da0474d5cde6
 
-<h2 align="center">Multi Plugs Detection</h2>
+<h2 align="left">Multi Plugs Detection</h2>
 
 https://github.com/user-attachments/assets/dfdc2f94-986e-41c6-be43-3dd95b32a150
 
-<h2 align="center">Socket Detection</h2>
+<h2 align="left">Socket Detection</h2>
 
 https://github.com/user-attachments/assets/3189735c-85e5-479d-81aa-e8236d2689f3
 
-<h2 align="center">Metal Plug Detection</h2>
+<h2 align="left">Metal Plug Detection</h2>
 
 https://github.com/user-attachments/assets/7592c309-d053-42e4-bfd8-661ae1e09728
 
-<h2 align="center">Black Plug Detection</h2>
+<h2 align="left">Black Plug Detection</h2>
 
 https://github.com/user-attachments/assets/210f970f-cf49-48e8-8127-c8c0341f7c0e
 
-<h2 align="center">Black Socket Detection</h2>
+<h2 align="left">Black Socket Detection</h2>
 
 https://github.com/user-attachments/assets/adbcae6c-49ce-4ba1-a8be-f61cf944f70e
 
 ### Object Grasping with MoveIt
 After that, the vision pipeline saves the pose of the socket and plug, and by making use of the MoveIt framework, to calculate the inverse kinematics for the plug, so that the UR3e cobot can grasp it, pick it, place it above the socket, and align it with the socket accordingly.
 
-### Reinforcement Learning for Object Manipulation
+### Reinforcement Learning for Object Insertion
 The next step, is to insert the plug into the socket, which is achieved by training in new poses and applying a pre-trained RL policy that has learned how to insert a plug, by using camera images and force/torque feedback to perform the contact-rich insertion, a trial and error method.
 
 <h2 align="center">Plug Insertion</h2>
@@ -57,22 +57,18 @@ The next step, is to insert the plug into the socket, which is achieved by train
 ### Different CNN Architectures and their Quantized Versions Benchmarking
 Furthermore, in this project in order to obtain a clearer view on the capabilities of CNN architectures, the ones that the entire vision pipeline is based on, i have benchmarked 3 custom CNNs, 2 transfer-learning models, and their FP32, FP16, and INT8 quantized versions, to check if by getting to lighter versions of the models, we loose a big part of their accuracy and precision.
 
-### Explainable Artificial Intelligence (XAI) on CNN Models and Detectron2
+### Explainable Artificial Intelligence (XAI) on CNNs, TFs, ResNet18 and Detectron2 Models
 Continuing, i have explored some Explainable Artificial Intelligence (XAI) methods such as Grad-CAM, to provide some transparency and honestly a clearer view on how do the AI CNN models operate, or on what features of the object they focus when classifying them! Deciphering the ambiguity of their the black-box nature. 
 
-<h2 align="center">Detectron2 XAI Results</h2>
+<h2 align="center">Detectron2 XAI Results on All 5 Objects</h2>
 
 <p align="center">
   <img width="1749" height="495" alt="plug_xai" src="https://github.com/user-attachments/assets/971a29ed-5b3b-4074-b8fe-b04d1a8f36c8" />
   <img width="1749" height="495" alt="socket_xai" src="https://github.com/user-attachments/assets/b68b26e2-5fbd-4b55-94f9-b88968414b38" />
   <img width="1749" height="495" alt="metal_plug_xai" src="https://github.com/user-attachments/assets/15e6834f-8b09-4273-835c-1c1b19e48f58" />
-</p>
-
-<p align="center">
   <img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" />
   <img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" />
 </p>
-
 
 ### Custom Made HMI for Training AI Vision Detectors
 Finally, to train and test the AI vision models like Detectron2 in this project, i have designed and developed a custom made HMI software tool. It offers options such as creating a dataset folder, capturing images live via a camera or loading them from a folder, annotating the objects of interest on the images manually by using SAM2 Vision from META or automatically by using SIFT + RANSAC feature detector or YOLOE Vision from Ultralytics. Then the user can split the dataset into train and validation subfolders inside the main dataset folder, perform augmentation and finally train, test and run live on camera the fine-tuned detector. Eventually, the user has the option to project the 6D pose of the detected objects to RViz 3D visualizer, to see them in simulation too.
