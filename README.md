@@ -64,15 +64,16 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
 <h2 align="center">Detectron2 XAI Results</h2>
 
 <p align="center">
-  <a<img width="1749" height="495" alt="plug_xai" src="https://github.com/user-attachments/assets/971a29ed-5b3b-4074-b8fe-b04d1a8f36c8" /> </a>
-  <a<img width="1749" height="495" alt="socket_xai" src="https://github.com/user-attachments/assets/b68b26e2-5fbd-4b55-94f9-b88968414b38" /> </a>
-  <a<img width="1749" height="495" alt="metal_plug_xai" src="https://github.com/user-attachments/assets/15e6834f-8b09-4273-835c-1c1b19e48f58" /> </a>
+  <img width="1749" height="495" alt="plug_xai" src="https://github.com/user-attachments/assets/971a29ed-5b3b-4074-b8fe-b04d1a8f36c8" />
+  <img width="1749" height="495" alt="socket_xai" src="https://github.com/user-attachments/assets/b68b26e2-5fbd-4b55-94f9-b88968414b38" />
+  <img width="1749" height="495" alt="metal_plug_xai" src="https://github.com/user-attachments/assets/15e6834f-8b09-4273-835c-1c1b19e48f58" />
 </p>
 
 <p align="center">
-  <a<img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" /> </a>
-  <a<img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" /> </a>
+  <img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" />
+  <img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" />
 </p>
+
 
 ### Custom Made HMI for Training AI Vision Detectors
 Finally, to train and test the AI vision models like Detectron2 in this project, i have designed and developed a custom made HMI software tool. It offers options such as creating a dataset folder, capturing images live via a camera or loading them from a folder, annotating the objects of interest on the images manually by using SAM2 Vision from META or automatically by using SIFT + RANSAC feature detector or YOLOE Vision from Ultralytics. Then the user can split the dataset into train and validation subfolders inside the main dataset folder, perform augmentation and finally train, test and run live on camera the fine-tuned detector. Eventually, the user has the option to project the 6D pose of the detected objects to RViz 3D visualizer, to see them in simulation too.
