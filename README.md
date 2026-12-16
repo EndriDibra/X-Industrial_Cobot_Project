@@ -5,6 +5,12 @@ It investigates the development and evaluation of an AI pipeline combining compu
 ### AI Vision Classification, Detection, Segmentation
 So, this implementation starts with the UR3e cobot utilizing its computer vision tasks, by using a Mask R-CNN model, the Detectron2 from META! The main purpose of the vision detector, is to classify and detect an object, and then segment its region-of-interest (ROI), which is a colored mask applied on the object, in order to distinguish it from the other objects around it.
 
+<h2 align="center">Plug</h2>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3d6a293c-8642-4628-a75b-da0474d5cde6" width="350" title="Plug">
+</p>
+
 ### Object Orientation Detection
 Then, for the purpose of ensuring that the detector is aware of where do the starting and ending point of the object begin and end, to eliminate the orientation ambiguity, the vision pipeline makes use of a ResNet18 CNN classifier, where it is trained with images that have the top and bottom view of the object. When the detector sees the object at its top view, then two keypoints (Rear, Front) are placed accordingly, creating an arrow that points and displays the angle that the object currently is at, starting from the the Rear point to the Front point. So, when the view is top, the Rear is placed in the right side of the object, and the Front in the left side of it. If it sees it at its bottom view, the two keypoints are reversed, thus the Rear is in the left side, and the Front in the right side. Finally, the top and bottom options of the object are decided from the user.
 
