@@ -2,7 +2,7 @@
 This is a project tailored to my internship conducted with Aalborg university and Fraunhofer IIS, in Dresden, for autumn semester and academic year 2026-2027.
 It investigates the development and evaluation of an AI pipeline combining computer vision and reinforcement learning, built to enable a UR3 collaborative robot to detect, grasp, and insert an industrial plug into its matching socket, both placed previously at arbitrary positions and orientations.
 
-<h2 align="center">UR3e Full Demonstration</h2>
+<h2 align="center">UR3e Full Demonstration Video</h2>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=lD4TMpEleD8" target="_blank">
@@ -10,14 +10,13 @@ It investigates the development and evaluation of an AI pipeline combining compu
   </a>
 </p>
 
-
 ### AI Vision Classification, Detection, Segmentation
 So, this implementation starts with the UR3e cobot utilizing its computer vision tasks, by using a Mask R-CNN model, the Detectron2 from META! The main purpose of the vision detector, is to classify and detect an object, and then segment its region-of-interest (ROI), which is a colored mask applied on the object, in order to distinguish it from the other objects around it.
 
 ### Object Orientation Detection
 Then, for the purpose of ensuring that the detector is aware of where do the starting and ending point of the object begin and end, to eliminate the orientation ambiguity, the vision pipeline makes use of a ResNet18 CNN classifier, where it is trained with images that have the top and bottom view of the object. When the detector sees the object at its top view, then two keypoints (Rear, Front) are placed accordingly, creating an arrow that points and displays the angle that the object currently is at, starting from the the Rear point to the Front point. So, when the view is top, the Rear is placed in the right side of the object, and the Front in the left side of it. If it sees it at its bottom view, the two keypoints are reversed, thus the Rear is in the left side, and the Front in the right side. Finally, the top and bottom options of the object are decided from the user.
 
-<h2 align="center">Plug Detection</h2>
+<h2 align="left">Plug Detection</h2>
 
 https://github.com/user-attachments/assets/3d6a293c-8642-4628-a75b-da0474d5cde6
 
