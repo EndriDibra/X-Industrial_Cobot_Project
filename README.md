@@ -105,6 +105,91 @@ Eventually, the user has the option to project the 6D pose of the detected objec
   </a>
 </p>
 
+### CNN and Transfer Learning Benchmarking and XAI Code
+The code for the CNN benchmarking and the Score-CAM / Grad-CAM explainability study above is in this repository, together with the dataset, the trained models and the results.
+
+#### Repository Structure
+```
+X-Industrial_Cobot_Project/
+├── Dataset/                  # Plug and socket images (train / val)
+├── CNNs/                     # 3 custom CNNs
+│   ├── cnn_models.py         # Trains, quantizes and benchmarks the 3 CNNs
+│   ├── test_cnn_video.py     # Live camera test of one model
+│   ├── fps_cnn_video.py      # Live camera FPS benchmark of every model version
+│   ├── crad_cam.py           # Score-CAM / Grad-CAM consistency across Keras, FP32, FP16, INT8
+│   ├── plots_archi.py        # Grid of architecture images (needs a CNNs/Architectures/ folder)
+│   ├── *.keras, *.tflite     # Trained models (Keras, FP32, FP16, INT8)
+│   ├── cnns_results.csv, all_metrics_bar_plots.png
+│   └── crad_cam_results.csv, crad_cam_summary.csv, crad_cam_images/
+└── TFs/                      # 2 transfer learning models (MobileNetV2, MobileNetV3-Small)
+    ├── tf_models.py          # Trains, quantizes and benchmarks the 2 MobileNets
+    ├── test_tf_video.py      # Live camera test of one model
+    ├── test_tf_image.py      # Tests one model on the first val image of each class
+    ├── fps_tfs_video.py      # Live camera FPS benchmark of every model version
+    ├── crad_cam.py           # Score-CAM / Grad-CAM consistency (log-odds weights for MobileNetV2)
+    ├── *.keras, *.tflite     # Trained models (Keras, FP32, FP16, INT8)
+    ├── mobilenet_comparison_results.csv, mobilenet_metrics_comparison.png
+    └── crad_cam_results.csv, crad_cam_summary.csv, crad_cam_images/
+```
+The files ending in `_old` (in TFs/) are the MobileNetV2 Score-CAM results before the log-odds weights were added, kept to show the score saturation problem.
+
+#### Dataset Structure
+The dataset is already split into train and val, with one folder per class. Every image is a 224x224 RGB PNG.
+```
+Dataset/
+├── train/
+│   ├── black_plug/      186 images
+│   ├── black_socket/    144 images
+│   ├── metal_plug/      180 images
+│   ├── plug/            198 images
+│   └── socket/          198 images
+└── val/
+    ├── black_plug/       21 images
+    ├── black_socket/     16 images
+    ├── metal_plug/       20 images
+    ├── plug/             22 images
+    └── socket/           22 images
+```
+In total 906 train and 101 val images. The class names are read from the folder names in alphabetical order, so a new class can be added just by adding a new folder in both train/ and val/.
+
+#### Installation
+The code was run with Python 3.11 and TensorFlow 2.15 (Keras 2).
+```bash
+pip install tensorflow==2.15.0 opencv-python numpy==1.26.4 pandas matplotlib seaborn scikit-learn scikit-image scipy psutil pillow
+```
+
+#### How to Run the Code
+Every script finds the dataset and the models relative to its own location, so it can be run from any folder.
+
+1. Training and benchmarking the models. Each script trains the models, saves the `.keras` model and its FP32, FP16 and INT8 `.tflite` versions, evaluates all of them on the val set, and saves a results CSV and a bar plot of accuracy, precision, recall, F1, size, latency and RAM.
+```bash
+python CNNs/cnn_models.py
+python TFs/tf_models.py
+```
+
+2. Testing a model on a live camera. Set `SELECTED_MODEL` at the top of the script to any `.keras` or `.tflite` file, then press `q` to quit.
+```bash
+python CNNs/test_cnn_video.py
+python TFs/test_tf_video.py
+```
+
+3. Testing a model on images from the val set. Set `MODEL_PATH` at the top of the script, then press any key for the next image or `q` to quit.
+```bash
+python TFs/test_tf_image.py
+```
+
+4. Measuring the FPS on a live camera. Every model version runs for 10 seconds, and the results are saved to `fps_results.csv` / `mobilenet_fps_results.csv`.
+```bash
+python CNNs/fps_cnn_video.py
+python TFs/fps_tfs_video.py
+```
+
+5. Running the explainability (XAI) study. Score-CAM is computed on the Keras model and on its FP32, FP16 and INT8 versions using the same masks, and the maps are compared with SSIM, top-k IoU and Spearman correlation. The results are saved to `crad_cam_results.csv` (one row per image), `crad_cam_summary.csv` (mean and std per model version) and `crad_cam_images/`. Running it again overwrites these files.
+```bash
+python CNNs/crad_cam.py
+python TFs/crad_cam.py
+```
+
 ### Conclusion
 As shown on the videos and images above, the UR3e cobot and the AI vision pipeline can successfully operate and execute their tasks. The proposed 5 objects are detected properly. The plug is indeed inserted into the socket by the UR3e cobot using its vision pipeline. However, it should be mentioned that rectangular shaped objects like the black socket, can cause a confusion regarding the part of the keypoints (Rear, Front) placement, since the placement is based on the short and long sides of the bounding box of an object. A rectangular shaped object, has its sides equally in length. That can be addressed as a limitation of the vision system, and a future task to be solved.
 
