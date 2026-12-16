@@ -64,14 +64,14 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
 <h2 align="center">Detectron2 XAI Results</h2>
 
 <p align="center">
-  <a<img width="1749" height="495" alt="plug" src="https://github.com/user-attachments/assets/cc870368-9915-46e3-b8e8-a06b5e3a3fdd" /> </a>
-  <a<img width="1749" height="495" alt="socket" src="https://github.com/user-attachments/assets/518d3afd-449a-405b-8b39-cd1b033139d1" /> </a>
-  <a<img width="1749" height="495" alt="metal_plug" src="https://github.com/user-attachments/assets/0a810db1-e919-4d9f-a27d-395d5b8eaf8b" /> </a>
+  <a<img width="1749" height="495" alt="plug_xai" src="https://github.com/user-attachments/assets/971a29ed-5b3b-4074-b8fe-b04d1a8f36c8" /> </a>
+  <a<img width="1749" height="495" alt="socket_xai" src="https://github.com/user-attachments/assets/b68b26e2-5fbd-4b55-94f9-b88968414b38" /> </a>
+  <a<img width="1749" height="495" alt="metal_plug_xai" src="https://github.com/user-attachments/assets/15e6834f-8b09-4273-835c-1c1b19e48f58" /> </a>
 </p>
 
 <p align="center">
-  <a<img width="1749" height="495" alt="black_plug" src="https://github.com/user-attachments/assets/91af86e2-ab70-4323-abb2-3ec34449bc81" /> </a>
-  <a<img width="1749" height="495" alt="black_socket" src="https://github.com/user-attachments/assets/4b4a447c-1b4a-4a1a-8a60-89ee27cb98a3" /> </a>
+  <a<img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" /> </a>
+  <a<img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" /> </a>
 </p>
 
 ### Custom Made HMI for Training AI Vision Detectors
