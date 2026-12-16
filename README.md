@@ -113,3 +113,6 @@ As shown on the videos and images above, the UR3e cobot and the AI vision pipeli
 ### Supervisors
 - Dimitris Chrysostomou, AAU
 - Martin Dehmel, Fraunhofer IIS
+
+### Academic Year
+- 2026 - 2027
