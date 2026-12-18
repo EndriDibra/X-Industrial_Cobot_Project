@@ -123,7 +123,7 @@ Eventually, the user has the option to project the 6D pose of the detected objec
 
 ---
 
-### Conclusion
+### Conclusion - Does It Work ?
 As shown on the videos and images above, the UR3e cobot and the AI vision pipeline can successfully operate and execute their tasks. The proposed 5 objects are detected properly. The plug is indeed inserted into the socket by the UR3e cobot using its vision pipeline. However, it should be mentioned that rectangular shaped objects like the black socket, can cause a confusion regarding the part of the keypoints (Rear, Front) placement, since the placement is based on the short and long sides of the bounding box of an object. A rectangular shaped object, has its sides equally in length. That can be addressed as a limitation of the vision system, and a future task to be solved.
 
 ---
