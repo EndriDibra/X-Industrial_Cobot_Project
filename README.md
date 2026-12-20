@@ -6,7 +6,7 @@ It investigates the development and evaluation of an AI pipeline combining compu
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=lD4TMpEleD8" target="_blank">
-    <img width="1275" height="717" alt="Endri_UR3e" src="https://github.com/user-attachments/assets/df94ec1d-a0c7-4406-83f9-6ee0a2779bcc" />
+    <img width="1275" height="717" alt="Endri_UR3e" src="https://github.com/user-attachments/assets/dfece813-5f90-4bf2-bd97-135479a65e3a" />
   </a>
 </p>
 
