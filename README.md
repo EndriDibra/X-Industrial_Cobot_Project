@@ -29,27 +29,27 @@ When the detector sees the object at its top view, then two keypoints (Rear, Fro
 
 <h2 align="left">Plug Detection</h2>
 
-https://github.com/user-attachments/assets/3d6a293c-8642-4628-a75b-da0474d5cde6
+https://github.com/user-attachments/assets/8ab16dda-fd75-4d24-ba42-91bc3ce4d35b
 
 <h2 align="left">Multi Plugs Detection</h2>
 
-https://github.com/user-attachments/assets/dfdc2f94-986e-41c6-be43-3dd95b32a150
+https://github.com/user-attachments/assets/8d046fa7-9bf6-4eed-b74a-df76a13621d0
 
 <h2 align="left">Socket Detection</h2>
 
-https://github.com/user-attachments/assets/3189735c-85e5-479d-81aa-e8236d2689f3
+https://github.com/user-attachments/assets/eb7e416f-1edd-4311-9376-0a4da3ad3a28
 
 <h2 align="left">Metal Plug Detection</h2>
 
-https://github.com/user-attachments/assets/7592c309-d053-42e4-bfd8-661ae1e09728
+https://github.com/user-attachments/assets/4f6914a5-76d8-4a2d-befb-9d2fd606c526
 
 <h2 align="left">Black Plug Detection</h2>
 
-https://github.com/user-attachments/assets/210f970f-cf49-48e8-8127-c8c0341f7c0e
+https://github.com/user-attachments/assets/852e54d7-f05f-4ed8-a33f-3ab6a5c24ea6
 
 <h2 align="left">Black Socket Detection</h2>
 
-https://github.com/user-attachments/assets/adbcae6c-49ce-4ba1-a8be-f61cf944f70e
+https://github.com/user-attachments/assets/afd96e6f-a47a-42ba-83d3-071a41baa3e5
 
 ---
 
@@ -65,7 +65,7 @@ The next step, is to insert the plug into the socket, which is achieved by train
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=qSq0PUcE7L0" target="_blank">
-    <img width="1810" height="831" alt="Image" src="https://github.com/user-attachments/assets/e92aa2ca-4a0c-4595-8cde-5d47986df42a" />
+    <img width="1810" height="831" alt="Image" src="https://github.com/user-attachments/assets/c09cb8e7-2c9e-4e2e-8e5d-15cac38e0e96" />
   </a>
 </p>
 
