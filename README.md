@@ -117,7 +117,7 @@ Eventually, the user has the option to project the 6D pose of the detected objec
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=I2uCC1cRZ7M" target="_blank">
-    <img width="545" height="376" alt="HMI_Start" src="https://github.com/user-attachments/assets/4319ec64-5752-4321-9b38-dd3c5c899140" />
+    <img width="545" height="376" alt="HMI_Start" src="https://github.com/user-attachments/assets/578c6c9c-eaf8-4725-8624-8b7232a77bf8" />
   </a>
 </p>
 
