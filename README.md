@@ -87,11 +87,16 @@ Continuing, i have explored some Explainable Artificial Intelligence (XAI) metho
 <h2 align="center">Detectron2 XAI Results on All 5 Objects</h2>
 
 <p align="center">
-  <img width="1749" height="495" alt="plug_xai" src="https://github.com/user-attachments/assets/971a29ed-5b3b-4074-b8fe-b04d1a8f36c8" />
-  <img width="1749" height="495" alt="socket_xai" src="https://github.com/user-attachments/assets/b68b26e2-5fbd-4b55-94f9-b88968414b38" />
-  <img width="1749" height="495" alt="metal_plug_xai" src="https://github.com/user-attachments/assets/15e6834f-8b09-4273-835c-1c1b19e48f58" />
-  <img width="1749" height="495" alt="black_plug_xai" src="https://github.com/user-attachments/assets/9dc5908e-b3d5-460e-80d5-3cc269c39c8d" />
-  <img width="1749" height="495" alt="black_socket_xai" src="https://github.com/user-attachments/assets/8d552db0-5d21-4f22-a0a8-30ecd789628a" />
+  <img width="1749" height="495" alt="plug" src="https://github.com/user-attachments/assets/477e5a03-7d1b-4aba-9f39-c4b70abd3502" />
+
+<img width="1749" height="495" alt="socket" src="https://github.com/user-attachments/assets/3af7dc90-d4a3-450e-8ba8-f00087cbbee1" />
+
+<img width="1749" height="495" alt="black_plug" src="https://github.com/user-attachments/assets/838d3b88-9b10-45d9-b2e1-17ea405309b4" />
+
+<img width="1749" height="495" alt="black_socket" src="https://github.com/user-attachments/assets/5469c8bc-ddfa-465a-ba0f-29f97b675a15" />
+
+<img width="1749" height="495" alt="metal_plug" src="https://github.com/user-attachments/assets/329a574b-4b37-4499-9d8c-f717ba338014" />
+
 </p>
 
 ---
